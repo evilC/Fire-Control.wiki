@@ -1,0 +1,11 @@
+No installation is required.
+
+Simply extract firectrl.exe to a location of your choice and run it.
+
+A little green `H` icon will appear in your system tray (Next to the clock) and a GUI should appear.
+
+```
+It is not recommended to put firectrl.exe on your desktop.
+As Fire Control creates an INI file to store your settings, you probably do not want this cluttering up your desktop.
+It is recommended instead that you put it somewhere else and drag a shortcut to your desktop.
+```
