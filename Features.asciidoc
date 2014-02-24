@@ -18,3 +18,15 @@ Assign a hotkey to double the *Fire Rate*. Useful with UACs to give you a button
 ```
 Assign a hotkey to toggle a weapon group on or off. Useful with TAG or Machine Guns (Or maybe Streaks).
 ```
+
+* Arm Lock Toggle
+```
+MWO's *Arm Lock Toggle* binding is not a toggle, but a momentary.
+Get a true Arm Lock Toggle using this feature.
+```
+
+* Jump Jet Spam
+```
+Repeatedly spams the jump jet key to assist climbing hills.
+```
+
