@@ -13,3 +13,8 @@ Useful to stop UACs from jamming, for example.
 ```
 Assign a hotkey to double the *Fire Rate*. Useful with UACs to give you a button that engages / disengages double shot mode.
 ```
+
+* Weapon Toggle
+```
+Assign a hotkey to toggle a weapon group on or off. Useful with TAG or Machine Guns (Or maybe Streaks).
+```
