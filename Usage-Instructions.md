@@ -16,10 +16,11 @@ In addition to weapon groups in the comma-separated list, you can use these comm
 * reset - Resets the sequence when the *Fire* button is released.
 
 eg: `3,4,5.reset` To cause the *Fire Sequence* to always start with `3` when you press the *Fire* button.
-* groupmode(<key>) - Toggles between sending *Fire Sequence* and `Key` when the *Fire Mode* hotkey is pressed.
+* groupmode(key) - Toggles between sending *Fire Sequence* and `Key` when the *Fire Mode* hotkey is pressed.
 
 eg: `3,4,5,groupmode(2)` To toggle between sending `3,4,5` and `2` when *Fire Mode* is pressed.
-*stagger(<index>, <time>) - Inserts a delay of `time` after the `index` shot in each fire.
+
+* stagger(index, time) - Inserts a delay of `time` after the `index` shot in each fire.
 
 eg: `3,4,5,stagger(1,10000) - A fire sequence of `3,4,5`, but each time the button is pressed, after the `1`st shot, a delay of `10000`ms is inserted.
 
