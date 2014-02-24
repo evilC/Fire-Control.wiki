@@ -101,6 +101,11 @@ To bind a hotkey, simply click the *Bind* button on that row, and then press the
 
 To unbind a hotkey, click it's *Bind* button and hold *Escape*
 
+###### Limit to Application
+This stops the hotkeys from triggering in applications other than MWO.
+
+You want this setting ON unless you are trying to test.
+
 ###### Wild Mode
 Wild Mode lets your hotkeys work, even when extra modifiers (Ctrl, Alt, Shift, Win) are held.
 
