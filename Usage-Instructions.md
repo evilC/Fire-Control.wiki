@@ -11,6 +11,14 @@ A comma separated list of weapon groups to fire.
 When the user holds the key bound to the *Fire* action in the *Bindings* tab, this sequence of keys will be sent at the rate specified in the *Fire Rate* box.
 
 For example, in these images, when the user holds the *Right Mouse Button*, the buttons `3` `4` will be sent at a rate of 500 milliseconds.
+###### SubCommands:
+In addition to weapon groups in the comma-separated list, you can use these commands:
+* reset
+```
+Resets the sequence when the *Fire* button is released.
+```
+eg: `3,4,5.reset` To cause the *Fire Sequence* to always start with `3` when you press the *Fire* button.
+* 
 
 ##### Fire Rate
 This is used to configure the *Fire Timing* feature.
@@ -44,7 +52,10 @@ Then, on the *Main* tab of FC, you set this *Arm Lock Toggle* option to the same
 Then you set your *FC Binding* to the key you normally would use in MWO for Arm Lock Toggle (ie Left Shift).
 
 ```
-Please be aware that when using this function, the toggle status may become out of sync if you open the chat box or map in game, or power down.
+Please be aware that when using this function, the toggle status may become out of sync if:
+1) You open the chat box or map in game.
+2) You show the scoreboard.
+3) Power down.
 
 Simply tapping the button twice will get it back in sync.
 ```
@@ -60,11 +71,9 @@ You can use this setting to have the Scroll Lock light on your keyboard reflect 
 
 ```
 Please be aware that this actually changes the status of Scroll Lock.
-```
 Some programs (eg SweetFX) use the status of Scroll Lock to toggle functionality, and this can interfere.
-
 If you are having problems, try setting this option to *None*
-
+```
 
 ##### MWO Jump Jet key
 This is used to configure the *Jump Jet Spam* feature.
@@ -79,6 +88,25 @@ When using the *Jump Jet Spam* Feature, the speed at which the Jump Jets are spa
 ---
 
 ![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_b.png "The Bindings Tab")
+This is where you set which keys you would like to use to trigger the various macro functions.
 
+If you do not wish to use a feature, leave the hotkey unbound.
+
+To unbind a hotkey, click it's *Bind* button and hold *Escape*
+
+##### Fire
+Triggers the *Fire Timing* feature. Will send the contents of the *Fire Sequence* box at a rate of *Fire Rate*
+
+##### Change Fire Rate
+Hotkey to double the *Fire Rate*
+
+##### Weapon Toggle
+Hotkey to trigger *Weapon Toggle*.
+
+##### Arm Lock Toggle
+Hotkey to trigger *Arm Lock Toggle*
+
+### Fire Mode Toggle
+This binding turns on and off the *Group Mode* subcommand of the *Fire Sequence* box.
 ---
 ![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_p.png "The Profile Tab")
