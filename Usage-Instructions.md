@@ -93,13 +93,18 @@ When using the *Jump Jet Spam* Feature, the speed at which the Jump Jets are spa
 
 ![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_b.png "The Bindings Tab")
 
-This is where you set which keys you would like to use to trigger the various macro functions.
+This is where you set which keys you would like to use to trigger the various macro functions ("Actions").
 
 If you do not wish to use a feature, leave the hotkey unbound.
 
 To bind a hotkey, simply click the *Bind* button on that row, and then press the key (or mouse) combination that you wish to use.
 
 To unbind a hotkey, click it's *Bind* button and hold *Escape*
+
+###### Wild Mode
+Wild Mode lets your hotkeys work, even when extra modifiers (Ctrl, Alt, Shift, Win) are held.
+
+For example, if you bound `F1` to an action, with *Wild Mode* off, if you were holding *Ctrl* while you hit `F1`, the action would not trigger. With *Wild Mode* on, it would.
 
 ##### Fire
 Triggers the *Fire Timing* feature. Will send the contents of the *Fire Sequence* box at a rate of *Fire Rate*
