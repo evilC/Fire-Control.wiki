@@ -1,2 +1,1 @@
-
 ![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_m.png "The Main Tab")
