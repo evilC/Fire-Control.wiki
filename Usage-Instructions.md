@@ -22,7 +22,7 @@ eg: `3,4,5,groupmode(2)` To toggle between sending `3,4,5` and `2` when *Fire Mo
 
 * stagger(index, time) - Inserts a delay of `time` after the `index` shot in each fire.
 
-eg: `3,4,5,stagger(1,10000) - A fire sequence of `3,4,5`, but each time the button is pressed, after the `1`st shot, a delay of `10000`ms is inserted.
+eg: `3,4,5,stagger(1,10000)` - A fire sequence of `3,4,5`, but each time the button is pressed, after the `1`st shot, a delay of `10000`ms is inserted.
 
 ##### Fire Rate
 This is used to configure the *Fire Timing* feature.
