@@ -1,0 +1,15 @@
+* Fire Timing
+```
+Fire weapon groups in a specified order at a specified rate of fire.
+Useful for fast-firing Autocannons (AC2, AC5, UAC5 etc) or for ripple firing missiles.
+```
+* Fire Limiting
+```
+When using the *Fire Timing* feature, optionally ignore clicks that are quicker than the specified *Fire Rate*.
+Useful to stop UACs from jamming, for example.
+```
+
+* Fire Rate Doubling
+```
+Assign a hotkey to double the *Fire Rate*. Useful with UACs to give you a button that engages / disengages double shot mode.
+```
