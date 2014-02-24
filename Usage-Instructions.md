@@ -92,6 +92,7 @@ When using the *Jump Jet Spam* Feature, the speed at which the Jump Jets are spa
 ---
 
 ![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_b.png "The Bindings Tab")
+
 This is where you set which keys you would like to use to trigger the various macro functions.
 
 If you do not wish to use a feature, leave the hotkey unbound.
@@ -114,3 +115,21 @@ Hotkey to trigger *Arm Lock Toggle*
 This binding turns on and off the *Group Mode* subcommand of the *Fire Sequence* box.
 ---
 ![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_p.png "The Profile Tab")
+
+This is where you can configure profiles for Fire Control.
+
+The contents of the *Main* and *Bindings* tabs are stored for each profile.
+
+```
+Note that it is advised that you make profiles for each *Weapon Loadout*, not each mech.
+
+That way, you will be able to share profiles across similar mechs.
+
+Also, when creating profiles for weapon loadouts, it is advised to list the weapon first, before the amount.
+
+eg:
+*AC2x3*, not *3xAC2*
+
+This way, all AC2 configs will be listed together, as the profile list is sorted alphabetically.
+
+```
