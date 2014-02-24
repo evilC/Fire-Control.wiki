@@ -17,7 +17,39 @@ This is used to configure the *Fire Timing* feature.
 
 For example, in these images, when the user holds the *Right Mouse Button*, the buttons *3* *4* will be sent at a rate of `500` milliseconds.
 
-#### 
+##### Weapon Toggle Group
+This is used to configure the *Weapon Toggle* feature.
+
+Select the weapon group that you wish to toggle on or off from the drop-down list.
+Whatever is bound to the *Weapon Group Toggle* action in the *Bindings* tab will toggle the weapon on or off.
+
+#### Arm Lock Toggle key
+This one is slightly more complicated, but very useful.
+
+The "Arm Lock Toggle" binding in MWO (We will call this the "MWO Binding" in future to avoid confusion) is not **not really a toggle**.
+
+You have to hold it to change the state of arm lock.
+
+This function allows you to have a true toggle on the key of your choice.
+
+To understand how this feature works, let us first make two definitions:
+
+* The *FC Binding*: The key you use to trigger this function (Whatever you bound to the *Arm Lock Toggle* setting on the *Bindings* tab of Fire Control)
+* The *MWO Binding*: The key you bound in MWO to *Arm Lock Toggle*.
+
+The *FC Binding* and the *MWO Binding* must be **different**.
+You will need to change your *MWO Binding* to one of the options in the *Arm Lock Toggle* dropdown (eg L).
+Then, on the *Main* tab of FC, you set this *Arm Lock Toggle* option to the same as you set above (eg L).
+Then you set your *FC Binding* to the key you normally would use in MWO for Arm Lock Toggle (ie Left Shift).
+
+##### Limit fire rate to specified rate (Stop 'Over-Clicking')
+This is used with the *Fire Timing* feature.
+
+If you release the button bound to the *Fire* action and click it again quicker than the rate specified in the *Fire Rate* box, this function will delay the shot until the specified delay has elapsed.
+
+This is useful with UACs to stop them jamming, and is also useful with LRMs and such that require a specific timing to maintain a constant stream.
+
+
 ---
 
 ![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_b.png "The Bindings Tab")
