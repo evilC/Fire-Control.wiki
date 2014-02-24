@@ -14,6 +14,7 @@ For example, in these images, when the user holds the *Right Mouse Button*, the 
 
 ##### Fire Rate
 This is used to configure the *Fire Timing* feature.
+The speed at which the *Fire Sequence* is sent (in milliseconds).
 
 For example, in these images, when the user holds the *Right Mouse Button*, the buttons *3* *4* will be sent at a rate of `500` milliseconds.
 
@@ -42,6 +43,11 @@ You will need to change your *MWO Binding* to one of the options in the *Arm Loc
 Then, on the *Main* tab of FC, you set this *Arm Lock Toggle* option to the same as you set above (eg L).
 Then you set your *FC Binding* to the key you normally would use in MWO for Arm Lock Toggle (ie Left Shift).
 
+```
+Please be aware that when using this function, the toggle status may become out of sync if you open the chat box or map in game, or power down.
+
+Simply tapping the button twice will get it back in sync.
+```
 ##### Limit fire rate to specified rate (Stop 'Over-Clicking')
 This is used with the *Fire Timing* feature.
 
@@ -49,7 +55,27 @@ If you release the button bound to the *Fire* action and click it again quicker 
 
 This is useful with UACs to stop them jamming, and is also useful with LRMs and such that require a specific timing to maintain a constant stream.
 
+##### Scroll Lock indicates status of
+You can use this setting to have the Scroll Lock light on your keyboard reflect the state of the various toggles.
 
+```
+Please be aware that this actually changes the status of Scroll Lock.
+
+Some programs (eg SweetFX) use the status of Scroll Lock to toggle functionality, and this can interfere.
+
+If you are having problems, try setting this option to *None*
+
+
+##### MWO Jump Jet key
+This is used to configure the *Jump Jet Spam* feature.
+If you change the *Jump Jet* binding in MWO from the default of *Space*, you will need to configure this to use this feature.
+Keys are AHK key names - http://ahkscript.org/docs/KeyList.htm
+
+This feature will give you a hotkey that will spam the jump jets quickly. Useful for climbing hills.
+
+##### Jump Jet Spam Rate
+When using the *Jump Jet Spam* Feature, the speed at which the Jump Jets are spammed (in milliseconds).
+```
 ---
 
 ![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_b.png "The Bindings Tab")
