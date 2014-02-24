@@ -90,7 +90,7 @@ This feature will give you a hotkey that will spam the jump jets quickly. Useful
 When using the *Jump Jet Spam* Feature, the speed at which the Jump Jets are spammed (in milliseconds).
 
 ---
-
+### Bindings tab
 ![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_b.png "The Bindings Tab")
 
 This is where you set which keys you would like to use to trigger the various macro functions ("Actions").
@@ -120,7 +120,9 @@ Hotkey to trigger *Arm Lock Toggle*
 
 ### Fire Mode Toggle
 This binding turns on and off the *Group Mode* subcommand of the *Fire Sequence* box.
+
 ---
+## Profiles tab
 ![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_p.png "The Profile Tab")
 
 This is where you can configure profiles for Fire Control.
