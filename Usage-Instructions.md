@@ -97,6 +97,8 @@ This is where you set which keys you would like to use to trigger the various ma
 
 If you do not wish to use a feature, leave the hotkey unbound.
 
+To bind a hotkey, simply click the *Bind* button on that row, and then press the key (or mouse) combination that you wish to use.
+
 To unbind a hotkey, click it's *Bind* button and hold *Escape*
 
 ##### Fire
