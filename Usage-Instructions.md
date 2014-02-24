@@ -60,7 +60,7 @@ You can use this setting to have the Scroll Lock light on your keyboard reflect 
 
 ```
 Please be aware that this actually changes the status of Scroll Lock.
-
+```
 Some programs (eg SweetFX) use the status of Scroll Lock to toggle functionality, and this can interfere.
 
 If you are having problems, try setting this option to *None*
@@ -75,7 +75,7 @@ This feature will give you a hotkey that will spam the jump jets quickly. Useful
 
 ##### Jump Jet Spam Rate
 When using the *Jump Jet Spam* Feature, the speed at which the Jump Jets are spammed (in milliseconds).
-```
+
 ---
 
 ![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_b.png "The Bindings Tab")
