@@ -30,6 +30,23 @@ The speed at which the *Fire Sequence* is sent (in milliseconds).
 
 For example, in these images, when the user holds the *Right Mouse Button*, the buttons *3* *4* will be sent at a rate of `500` milliseconds.
 
+##### Send key up on Fire
+If enabled, when you press the key bound to the Fire action, an up event is sent for that key.
+
+This has the effect of stopping it from triggering actions in MWO.
+
+For example, If the Fire action was bound to Right Mouse (RMB)...
+
+OFF: When you press RMB, weapon group 2 will fire in addition to the Fire Sequence.
+ON: When you press RMB, weapon group 2 will not fire, but the Fire Sequence will.
+
+##### Limit fire rate to specified rate (Stop 'Over-Clicking')
+This is used with the *Fire Timing* feature.
+
+If you release the button bound to the *Fire* action and click it again quicker than the rate specified in the *Fire Rate* box, this function will delay the shot until the specified delay has elapsed.
+
+This is useful with UACs to stop them jamming, and is also useful with LRMs and such that require a specific timing to maintain a constant stream.
+
 ##### Weapon Toggle Group
 This is used to configure the *Weapon Toggle* feature.
 
@@ -63,12 +80,6 @@ Please be aware that when using this function, the toggle status may become out 
 
 Simply tapping the button twice will get it back in sync.
 ```
-##### Limit fire rate to specified rate (Stop 'Over-Clicking')
-This is used with the *Fire Timing* feature.
-
-If you release the button bound to the *Fire* action and click it again quicker than the rate specified in the *Fire Rate* box, this function will delay the shot until the specified delay has elapsed.
-
-This is useful with UACs to stop them jamming, and is also useful with LRMs and such that require a specific timing to maintain a constant stream.
 
 ##### Scroll Lock indicates status of
 You can use this setting to have the Scroll Lock light on your keyboard reflect the state of the various toggles.
