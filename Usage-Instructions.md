@@ -1,3 +1,6 @@
+### General instructions
+If you are unsure what something does, hover the mouse over it for ToolTips showing information about that item.
+
 ### Main tab
 ![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_m.png "The Main Tab")
 
