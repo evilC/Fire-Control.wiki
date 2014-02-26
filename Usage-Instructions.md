@@ -38,6 +38,7 @@ This has the effect of stopping it from triggering actions in MWO.
 For example, If the Fire action was bound to Right Mouse (RMB)...
 
 OFF: When you press RMB, weapon group 2 will fire in addition to the Fire Sequence.
+
 ON: When you press RMB, weapon group 2 will not fire, but the Fire Sequence will.
 
 ##### Limit fire rate to specified rate (Stop 'Over-Clicking')
