@@ -18,8 +18,9 @@ For example, in these images, when the user holds the *Right Mouse Button*, the 
 In addition to weapon groups in the comma-separated list, you can use these commands:
 * reset - Resets the sequence when the *Fire* button is released.
 
-eg: `3,4,5.reset` To cause the *Fire Sequence* to always start with `3` when you press the *Fire* button.
-* groupmode(key) - Toggles between sending *Fire Sequence* and `Key` when the *Fire Mode* hotkey is pressed.
+eg: `3,4,5,reset` To cause the *Fire Sequence* to always start with `3` when you press the *Fire* button.
+* groupmode(key) - Toggles between sending *Fire Sequence* (At a rate specified by the *Fire Rate*) and `Key` (No Fire Timing, just holds and releases the key),  when the *Fire Mode* hotkey is pressed.
+The idea of this mode is to allow you to switch between "Chain Fire" and "Alpha" fire modes.
 
 eg: `3,4,5,groupmode(2)` To toggle between sending `3,4,5` and `2` when *Fire Mode* is pressed.
 
