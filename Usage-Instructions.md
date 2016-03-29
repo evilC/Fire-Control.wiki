@@ -1,6 +1,9 @@
 ### General instructions
 If you are unsure what something does, hover the mouse over it for ToolTips showing information about that item.
 
+### Before you start
+Make sure that in MWO, the 1-6 keys on the number strip above the letters are bound to fire weapon groups 1 to 6. It is recommended that you `DO NOT` use the Numpad keys.  
+
 ### Main tab
 ![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_m.png "The Main Tab")
 
