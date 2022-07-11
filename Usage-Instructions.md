@@ -5,7 +5,7 @@ If you are unsure what something does, hover the mouse over it for ToolTips show
 Make sure that in MWO, the 1-6 keys on the number strip above the letters are bound to fire weapon groups 1 to 6. It is recommended that you *DO NOT* use the Numpad keys.  
 
 ### Main tab
-![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_m.png "The Main Tab")
+![alt text](https://raw.githubusercontent.com/evilC/Fire-Control/master/firectrl_m.png "The Main Tab")
 
 The main tab is where you configure the various features of FC
 
@@ -110,7 +110,7 @@ When using the *Jump Jet Spam* Feature, the speed at which the Jump Jets are spa
 
 ---
 ### Bindings tab
-![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_b.png "The Bindings Tab")
+![alt text](https://raw.githubusercontent.com/evilC/Fire-Control/master/firectrl_b.png "The Bindings Tab")
 
 This is where you set which keys you would like to use to trigger the various macro functions ("Actions").
 
@@ -147,7 +147,7 @@ This binding turns on and off the *Group Mode* subcommand of the *Fire Sequence*
 
 ---
 ## Profiles tab
-![alt text](http://evilc.com/files/ahk/mwo/firectrl/firectrl_p.png "The Profile Tab")
+![alt text](https://raw.githubusercontent.com/evilC/Fire-Control/master/firectrl_p.png "The Profile Tab")
 
 This is where you can configure profiles for Fire Control.
 
